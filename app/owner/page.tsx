@@ -1,9 +1,9 @@
-import Header from "../../components/Header";
-import Button from "../../components/ui/Button";
-import Badge from "../../components/ui/Badge";
-import Card from "../../components/ui/Card";
-import PageHeader from "../../components/ui/PageHeader";
-import { cars } from "../../data/cars";
+import Header from "../components/Header";
+import Button from "../components/ui/Button";
+import Badge from "../components/ui/Badge";
+import Card from "../components/ui/Card";
+import PageHeader from "../components/ui/PageHeader";
+import { cars } from "../data/cars";
 
 function formatPrice(price: number) {
   return price.toLocaleString("vi-VN") + "đ/ngày";
