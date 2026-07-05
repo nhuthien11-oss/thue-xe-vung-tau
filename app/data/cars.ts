@@ -1,0 +1,73 @@
+export const cars = [
+  {
+    id: 1,
+    name: "Honda Vision 2023",
+    brand: "Honda",
+    category: "Xe tay ga",
+    image:
+      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1200",
+    location: "Bãi Sau",
+    owner: "Nguyễn Minh",
+    price: 180000,
+    rating: 4.9,
+    reviews: 28,
+    status: "Đang cho thuê",
+    delivery: true,
+    verified: true,
+    deposit: false,
+  },
+
+  {
+    id: 2,
+    name: "SH Mode 2022",
+    brand: "Honda",
+    category: "Xe tay ga",
+    image:
+      "https://images.unsplash.com/photo-1517846693594-1567da72af75?q=80&w=1200",
+    location: "Long Cung",
+    owner: "Trần Minh",
+    price: 280000,
+    rating: 4.9,
+    reviews: 31,
+    status: "Sẵn sàng",
+    delivery: true,
+    verified: true,
+    deposit: false,
+  },
+
+  {
+    id: 3,
+    name: "Toyota Vios 2022",
+    brand: "Toyota",
+    category: "Ô tô 5 chỗ",
+    image:
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200",
+    location: "Bãi Trước",
+    owner: "Lê Thành",
+    price: 850000,
+    rating: 4.8,
+    reviews: 42,
+    status: "Sẵn sàng",
+    delivery: true,
+    verified: true,
+    deposit: true,
+  },
+
+  {
+    id: 4,
+    name: "Mitsubishi Xpander",
+    brand: "Mitsubishi",
+    category: "Ô tô 7 chỗ",
+    image:
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200",
+    location: "Long Hải",
+    owner: "Phạm Hải",
+    price: 1200000,
+    rating: 4.8,
+    reviews: 19,
+    status: "Sẵn sàng",
+    delivery: true,
+    verified: true,
+    deposit: true,
+  },
+];
